@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "LifeOS: Dev Server",
+			"type": "shell",
+			"command": "Set-Location web; corepack pnpm exec next dev --hostname 127.0.0.1",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
